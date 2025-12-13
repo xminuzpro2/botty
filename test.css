@@ -1,0 +1,96 @@
+/*Light-mode login*/
+.css-1doqdpp {
+    font-family: 'Lucida Sans' !important;
+    font-weight: 800 !important;
+    font-size: 3rem !important;
+    line-height: 1.5 !important;
+    text-align: center;
+    color: rgb(53, 44, 44) !important;
+}
+
+.css-k4z700 {
+    font-family: 'Lucida Sans' !important;
+}
+
+/*Dark-mode login*/
+.css-1ocz4fd {
+    font-family: 'Lucida Sans' !important;
+    font-weight: 800 !important;
+    font-size: 3rem !important;
+    line-height: 1.5 !important;
+}
+
+/* "Upper Right Profile Guy" Color - Dark Mode*/
+.css-1cf8j3a {
+    background-color: rgb(0,175,239)!important;
+}
+
+/* Upper Right Profile Guy Color - Light Mode*/
+.css-1ecxs1h{
+    background-color: rgb(0,175,239) !important;
+}
+
+/* "Browse Files" - Dark Mode */
+.css-1px1gl2 {
+    background-color: rgb(22, 117, 13) !important;
+}
+
+/* Browse Files - Light Mode */
+.css-c6w2dx {
+    background-color: rgb(0,175,239) !important;
+}
+
+/* "Chat" Text Color - Light Mode*/
+.css-1vhtqje {
+    color: rgb(0,175,239) !important;
+}
+
+/* "New Chat" Color and Border - Light Mode*/
+.css-1ruedog {
+    color: rgb(0, 0, 0) !important;
+    border:1px solid rgba(4, 79, 5, 0.5) !important;
+}
+
+.css-1vo0xo3 {
+    color: rgb(102, 106, 102) !important;
+    border: 2px solid rgb(106, 106, 106) !important;
+}
+
+.css-1kby347{
+    color: rgb(255, 255, 255) !important;
+    border: 1px solid rgb(102, 106, 102) !important;
+}
+
+.css-43tnih {
+    border: 1px solid rgb(102, 106, 102) !important;
+}
+
+.css-1vtij9r {
+    background-color: rgb(50, 125, 82) !important;
+}
+
+.css-jebtec {
+    font-family: 'Lucida Sans' !important;
+    border-color: chartreuse !important;
+    background-color: rgb(50, 125, 82) !important;
+}
+
+.css-18q1fsk {
+    background-color: rgb(50, 125, 82) !important;
+}
+
+.css-1ovfv5w {
+    background-color: rgb(50, 125, 82) !important;
+}
+
+.MuiStack-root.watermark {
+    visibility: hidden !important;
+}
+
+.MuiStack-root.watermark::before{
+    content: "bustaniBOT inaweza kufanya makosa.";
+    font-size: x-small;
+    color: grey;
+    visibility: visible !important;
+    /* Other CSS styles for the pseudo-element */
+}

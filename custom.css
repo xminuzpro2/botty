@@ -1,0 +1,11 @@
+.MuiStack-root.watermark {
+    visibility: hidden !important;
+}
+
+.MuiStack-root.watermark::before{
+    content: "bustaniBOT inaweza kufanya makosa.";
+    font-size: x-small;
+    color: grey;
+    visibility: visible !important;
+    /* Other CSS styles for the pseudo-element */
+}
